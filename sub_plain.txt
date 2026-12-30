@@ -1,6 +1,12 @@
 
 
-vless://1bcc3093-5dc5-45a1-becc-4bf133cb1267@104.21.46.87:443?&security=tls&fp=chrome&alpn=h3&sni=lunex.zonexbest.xyz&type=ws&headerType=none&host=lunex.zonexbest.xyz&path=%2FLunex#🇩🇪[www.v2nodes.com] vless-DE-16275832
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@a-3f5364904830.cuivert.ir:443#🇳🇱[www.v2nodes.com] ss-NL-16276167
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@a-3f5364904830.cuivert.ir:443#🏳[www.v2nodes.com] ss--16276160
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.111:19999#🇬🇧[www.v2nodes.com] ss-GB-16276154
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@a-3f5364904830.cuivert.ir:443#🇳🇱[www.v2nodes.com] ss-NL-16276136
+vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@f-input-1.kryvento.ir:443?sni=f-output-1.kryvento.ir&alpn=h2%2Chttp/1.1&fp=chrome&security=tls#🇫🇮[www.v2nodes.com] vless-FI-16276017
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhW3d3dy52Mm5vZGVzLmNvbV0gdm1lc3MtLTE2Mjc2MDEwREUiLCJhZGQiOiIxODYuMjQwLjE0OS4yMTkiLCJwb3J0IjoiODAiLCJ0eXBlIjoibm9uZSIsImlkIjoiODg3MGMwNGYtZmI3NS00NTZmLWFlOWQtYjhhMTg5Y2NkM2VmIiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ilwvdm1lc3MiLCJob3N0Ijoic21hcnR5LmNvLnVrLmVsc2hlcmlmMTIzLm9ubGluZSIsInRscyI6IiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
+vless://1bcc3093-5dc5-45a1-becc-4bf133cb1267@104.21.46.87:443?&security=tls&fp=chrome&alpn=h3&sni=lunex.zonexbest.xyz&type=ws&headerType=none&host=lunex.zonexbest.xyz&path=%2FLunex#🏳[www.v2nodes.com] vless-
 ss://YWVzLTI1Ni1nY206QXNkMTIzNDU2N0A@43.130.226.85:443#🇯🇵[www.v2nodes.com] ss-JP-16275570
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1W3d3dy52Mm5vZGVzLmNvbV0gdm1lc3MtSlAtMTYyNzU1NjkiLCJhZGQiOiI4LjIxMS4xNjMuMTQwIiwicG9ydCI6IjgwIiwidHlwZSI6Im5vbmUiLCJpZCI6ImYwZDM5ODdmLTg0ZjUtNDE3ZC05NWFkLTJhMmYzZGYyYTAwYyIsImFpZCI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiJcL3Nwbi5odG1sIiwiaG9zdCI6InJlYWxuYW1lLmNoaW5hdGVsZWNvbWhrLmNvbSIsInRscyI6IiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5YjhjOHM1Z3BibHloaWE3@172.238.113.152:443#🇩🇪[www.v2nodes.com] ss-DE-16275557
@@ -19,12 +25,6 @@ vless://E236E279-7C1B-4A20-9AD6-DA0E067D0282@prem-n1.go-cdn.dev:34038?allowInsec
 vless://E236E279-7C1B-4A20-9AD6-DA0E067D0082@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#🇸🇬[www.v2nodes.com] vless-SG-16274945
 vless://E236E279-7C1B-4A20-9AD6-DA0E067D0556@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#🇹🇼[www.v2nodes.com] vless-TW-16274944
 vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?type=ws&host=d37bawnvqx75hf.cloudfront.net&path=/yay#🇹🇭[www.v2nodes.com] vless--16274775TH
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0289@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#🇫🇷[www.v2nodes.com] vless-FR-16274759
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0566@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#🇬🇧[www.v2nodes.com] vless-GB-16274758
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0616@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#🇻🇳[www.v2nodes.com] vless-VN-16274757
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0495@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#🇭🇰[www.v2nodes.com] vless-HK-16274756
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=qq&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1&type=tcp&headerType=none#🇮🇹[www.v2nodes.com] vless-IT-16274596
-vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=veylr.org&type=ws&headerType=none&host=veylr.org&path=%2Fapi%2Fv2%2Fevents#🇳🇱[www.v2nodes.com] vless-NL-16274594
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#%E8%8B%B1%E5%9B%BD+V2CROSS.COM
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyZGI5ODVmNi0yMWJmLTQwYzItYTRmMS00Y2UyY2Y5MGIxYzI=@13.229.204.74:8443#%E6%96%B0%E5%8A%A0%E5%9D%A1+Amazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83
 vless://3bf2781f-63a2-4c38-ad02-2cc337c2f7fa@www.glassdoor.com:8880?security=none&type=ws&path=/pyip=ProxyIP.SG.CMLiussss.net&host=silent-heart-175f.325-a85.workers.dev&packetEncoding=xudp&sni=www.glassdoor.com#%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9
