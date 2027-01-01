@@ -1,13 +1,19 @@
 
 
+vless://53bda1a6-82d2-44e1-a1fe-47b9065e96bc@180.131.145.30:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=1357c0a9ac12743a&pbk=Pq9IZOCAjF_TuwdqVoGTr0pbZkCsMdhLoFb7P0PtjS4&encryption=none#🇺🇸[www.v2nodes.com] vless-US-16277550
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGY4XHVkODNjXHVkZGVjW3d3dy52Mm5vZGVzLmNvbV0gdm1lc3MtU0ctMTYyNzc1MjkiLCJhZGQiOiJzZzIuc3ByZWFkLWRldi5jb20iLCJwb3J0IjoiODQ0MyIsInR5cGUiOiJub25lIiwiaWQiOiJhYWFmNTNhYi0yN2RhLTQ5NTctYjEzNi1jY2YyNDE0ZGIwYTQiLCJhaWQiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiXC9hNTk2YzFkYmJkNzMwXC8iLCJob3N0Ijoic2cyLnNwcmVhZC1kZXYuY29tIiwidGxzIjoidGxzIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
+vless://dc764d09-375d-4697-99cf-ffe6b3b01f96@8.220.219.254:443?&type=ws&headerType=none&path=%2Fws#🇰🇷[www.v2nodes.com] vless-KR-16277521
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206YktJSGIwQ2dUR2dNZ1JzQk9xSTAydz09@91.110.234.25:8443#🇬🇧[www.v2nodes.com] ss--16277509GB
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.134.243:19999#🇫🇷[www.v2nodes.com] ss-FR-16277502
+vless://2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5@openai.com:2083?&security=tls&fp=unsafe&sni=mizan.testupload.ir&type=ws&headerType=none&host=mizan.testupload.ir&path=%2Fghortangooleh#🏳[www.v2nodes.com] vless-
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.101.118:19999#🏳[www.v2nodes.com] ss--16276955
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@a-3f5364904830.cuivert.ir:443#🇳🇱[www.v2nodes.com] ss-NL-16276770
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.99:19999#🇫🇷[www.v2nodes.com] ss-FR-16276507
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.99:19999#🏳[www.v2nodes.com] ss-
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@a-3f5364904830.cuivert.ir:443#🇳🇱[www.v2nodes.com] ss-NL-16276466
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4W3d3dy52Mm5vZGVzLmNvbV0gdm1lc3MtVVMtMTYyNzYzMjIiLCJhZGQiOiIzOC44Ni4xMzUuMTI3IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
 vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU2XHVkODNjXHVkZGY5W3d3dy52Mm5vZGVzLmNvbV0gdm1lc3MtQVQtMTYyNzYzMTYiLCJhZGQiOiIxNTQuNDcuMTkuMjYiLCJwb3J0IjoxMjcwLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@a-3f5364904830.cuivert.ir:443#🇳🇱[www.v2nodes.com] ss-NL-16276314
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@a-3f5364904830.cuivert.ir:443#🇳🇱[www.v2nodes.com] ss-NL-16276167
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@130.78.27.172:443#🇳🇱[www.v2nodes.com] ss-NL-16276167
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@a-3f5364904830.cuivert.ir:443#🇳🇱[www.v2nodes.com] ss--16276160NL
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.111:19999#🇬🇧[www.v2nodes.com] ss-GB-16276154
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@a-3f5364904830.cuivert.ir:443#🇳🇱[www.v2nodes.com] ss-NL-16276136
@@ -19,12 +25,6 @@ vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1W3d3dy52Mm5vZGVzLmNv
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5YjhjOHM1Z3BibHloaWE3@172.238.113.152:443#🇩🇪[www.v2nodes.com] ss-DE-16275557
 vless://61bbdd12-1ae7-42ad-9d76-b243c31e8516@45.135.235.1:443?&security=tls&fp=chrome&sni=permskiykray.click&type=ws&headerType=none&host=permskiykray.click&path=%2F#🇩🇪[www.v2nodes.com] vless-DE-16275556
 vless://VnexVpn@s.vnexjet.ir:9443?sni=s.vnexjet.ir&fp=chrome&security=tls#🏳[www.v2nodes.com] vless-
-vless://c41d4411-a8d7-4ac4-83ed-4f0398f171ed@31.76.104.19:2083?&security=tls&fp=firefox&sni=onecloudstream.com&type=ws&headerType=none&path=%2Fvless-ws#🇱🇻[www.v2nodes.com] vless-LV-16275204
-vless://ff1c539d-1ec9-43c6-855e-46167eed6a46@51.49.159.228:80?sni=51.49.159.228&fp=chrome#🇪🇸[www.v2nodes.com] vless-ES-16275202
-vless://b538377e-c372-414d-bd02-becfed21852f@217.12.207.246:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=shazam.wbciran.com&type=ws&headerType=none&host=shazam.wbciran.com&path=%2Fu7HtaBd#🇺🇸[www.v2nodes.com] vless-US-16275180
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4W3d3dy52Mm5vZGVzLmNvbV0gdm1lc3MtVVMtMTYyNzQ5OTIiLCJhZGQiOiJnaHVzMDYud2VzdG1ncmVlbi5jb20iLCJwb3J0IjoiNDQzIiwidHlwZSI6Im5vbmUiLCJpZCI6IjQwYTg2YWIxLWQwMzMtNDBiMS1iMjhiLTEyOWE1NzNlYjU2ZCIsImFpZCI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiJcL3dlcyIsImhvc3QiOiJnaHVzMDYud2VzdG1ncmVlbi5jb20iLCJ0bHMiOiJ0bHMiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
-vless://551bfb4b-7658-4126-a79b-4da0e11e9c92@132.145.119.56:21467?&fp=chrome&sni=132.145.119.56&type=ws&headerType=none&host=132.145.119.56&path=%2F#🏳[www.v2nodes.com] vless--16274989
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4W3d3dy52Mm5vZGVzLmNvbV0gdm1lc3MtVVMtMTYyNzQ5NzUiLCJhZGQiOiJnaHVzMDIud2VzdG1ncmVlbi5jb20iLCJwb3J0IjoiNDQzIiwidHlwZSI6Im5vbmUiLCJpZCI6IjM2YTQ2NzU1LTIzMzYtNDY0Zi04ZDlhLTQ2M2NiNjQ3MGYwMSIsImFpZCI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiJcL3dlcyIsImhvc3QiOiJnaHVzMDIud2VzdG1ncmVlbi5jb20iLCJ0bHMiOiJ0bHMiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#%E8%8B%B1%E5%9B%BD+V2CROSS.COM
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyZGI5ODVmNi0yMWJmLTQwYzItYTRmMS00Y2UyY2Y5MGIxYzI=@13.229.204.74:8443#%E6%96%B0%E5%8A%A0%E5%9D%A1+Amazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83
 vless://3bf2781f-63a2-4c38-ad02-2cc337c2f7fa@www.glassdoor.com:8880?security=none&type=ws&path=/pyip=ProxyIP.SG.CMLiussss.net&host=silent-heart-175f.325-a85.workers.dev&packetEncoding=xudp&sni=www.glassdoor.com#%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9
